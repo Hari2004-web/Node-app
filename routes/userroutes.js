@@ -8,7 +8,7 @@ router.get('/' , (req,res) => {
 router.get('/profile', (req,res) => {
     res.send('Profile of the User')
 });
-
+//user add function
 router.post('/add' , (req,res) => {
     const newUser = req.body
     console.log('newUser:' , newUser);
